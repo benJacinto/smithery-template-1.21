@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "smithery",
+	"version": "${version}",
+	"name": "Smithery",
+	"description": "Tool Smithing mod by BenJacinto",
+	"authors": [
+		"BenJacinto"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/benJacinto/smithery-template-1.21"
+	},
+	"license": "MIT",
+	"icon": "assets/smithery/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.benjacinto.smithery.Smithery"
+		],
+		"fabric-datagen": [
+			"net.benjacinto.smithery.SmitheryDataGenerator"
+		],
+        "client": [
+          "net.benjacinto.smithery.SmitheryClient"
+        ]
+    },
+	"mixins": [
+		"smithery.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
